@@ -1,0 +1,13 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="100" viewBox="0 0 1000 100">
+  <text
+    x="500"
+    y="65"
+    text-anchor="middle"
+    font-family="Arial, sans-serif"
+    font-size="46"
+    font-weight="700"
+  >
+    <tspan fill="#6685C5">Привет, я </tspan><tspan fill="#8064B5">dkbunnyx</tspan><tspan fill="#FFFFFF"> 👋</tspan>
+  </text>
+</svg>
