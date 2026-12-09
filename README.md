@@ -1,4 +1,6 @@
-<h1 align="center"> <span style="color:#6685C5">Привет, я </span><span style="color:#8064B5">dkbunnyx</span> 👋</h1>
+<h1 align="center">
+  <font color="#6685C5">Привет, я </font><font color="#8064B5">dkbunnyx</font> 👋
+</h1>
 <h3 align="center">
   Python Developer · Pygram Creator · Open Source Enthusiast
 </h3>
